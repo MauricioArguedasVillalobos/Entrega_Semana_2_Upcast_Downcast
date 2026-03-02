@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="main.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Practica__1_Herencia_animal" TARGET_NAME="main.cpp" CONFIG_NAME="main.cpp">
+    <option name="sourceFile" value="C:\Users\mauar\OneDrive\Documentos\Universidad Nacional\Ingeniería en Sistemas de Información\3. I Ciclo 2026\Programación II - EIF204\Trabajos Semanales\Practica #1 Herencia animal_Upcast\.idea\Practica #1 Herencia animal.iml" />
+    <method v="2">
+      <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+    </method>
+  </configuration>
+</component>
